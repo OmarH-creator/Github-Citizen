@@ -59,19 +59,19 @@
     }
   },
   "clock": {
-    "tick": 879,
+    "tick": 880,
     "day": 37,
-    "sim_time": "21:40",
-    "last_tick_utc": "2026-11-29T23:01:08Z",
+    "sim_time": "22:40",
+    "last_tick_utc": "2026-11-30T04:05:21Z",
     "season": "autumn",
     "weather": "rain"
   },
   "physical": {
-    "energy": 27,
+    "energy": 24,
     "hunger": 100,
     "health": 0,
     "fitness": 40,
-    "sleep": 32,
+    "sleep": 29,
     "stress": 8
   },
   "emotional": {
