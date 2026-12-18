@@ -59,19 +59,19 @@
     }
   },
   "clock": {
-    "tick": 917,
+    "tick": 918,
     "day": 39,
-    "sim_time": "11:40",
-    "last_tick_utc": "2026-12-18T07:54:50Z",
+    "sim_time": "12:40",
+    "last_tick_utc": "2026-12-18T14:48:53Z",
     "season": "winter",
     "weather": "clear"
   },
   "physical": {
-    "energy": 81,
+    "energy": 78,
     "hunger": 100,
     "health": 0,
     "fitness": 40,
-    "sleep": 100,
+    "sleep": 97,
     "stress": 0
   },
   "emotional": {
@@ -125,9 +125,9 @@
     ]
   },
   "activity": {
-    "current": "sleeping",
+    "current": "waking up",
     "location": "bed",
-    "since_tick": 910,
+    "since_tick": 918,
     "note": "Took a slow shower and changed into clean clothes while fog settled outside."
   },
   "interests": [
