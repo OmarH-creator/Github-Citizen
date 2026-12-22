@@ -237,6 +237,13 @@
       "time": "00:40",
       "kind": "heartbeat",
       "text": "Day 40 began. Cloudy outside."
+    },
+    {
+      "tick": 936,
+      "day": 40,
+      "time": "06:40",
+      "kind": "heartbeat",
+      "text": "Ran out of energy and fell asleep without deciding to."
     }
   ]
 }
