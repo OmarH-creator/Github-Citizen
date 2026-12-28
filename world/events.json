@@ -251,6 +251,13 @@
       "time": "00:40",
       "kind": "heartbeat",
       "text": "Day 41 began. Snow outside."
+    },
+    {
+      "tick": 960,
+      "day": 41,
+      "time": "06:40",
+      "kind": "heartbeat",
+      "text": "Ran out of energy and fell asleep without deciding to."
     }
   ]
 }
