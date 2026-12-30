@@ -59,20 +59,20 @@
     }
   },
   "clock": {
-    "tick": 963,
+    "tick": 964,
     "day": 41,
-    "sim_time": "09:40",
-    "last_tick_utc": "2026-12-29T18:39:16Z",
+    "sim_time": "10:40",
+    "last_tick_utc": "2026-12-30T00:17:02Z",
     "season": "winter",
     "weather": "snow"
   },
   "physical": {
-    "energy": 45,
+    "energy": 54,
     "hunger": 100,
     "health": 0,
     "fitness": 40,
-    "sleep": 82,
-    "stress": 8
+    "sleep": 93,
+    "stress": 5
   },
   "emotional": {
     "mood": 35,
@@ -146,7 +146,7 @@
     "plants_owned": 1,
     "money_earned": 1400,
     "projects_finished": 0,
-    "hours_slept": 209,
+    "hours_slept": 210,
     "ideas_saved": 4,
     "repos_visited": 6
   },
